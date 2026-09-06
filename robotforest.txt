@@ -1,0 +1,103 @@
+      "title": "THE QUIET NEST",
+      "subtitle": "A round clearing under sleeping relay branches",
+      "intro": [
+        "The forest sleeps beneath the night, its copper branches miss the light.",
+        "One tiny lamp dreams so slow, wake it softly, make it glow.",
+        "Guide the moths and do not race, all the light will find its place."
+      ],
+      "prompt": "Wake the sleepy relay lamp.",
+      "complete_line": "Click! The first light remembers how to glow.",
+
+
+
+
+      "title": "LANTERN LANE",
+      "subtitle": "Three friendly lights beyond a copper hedge maze",
+      "intro": [
+        "Lantern trees hide down the lane, each holds a note to sing again.",
+        "Moths bring starlight, bright and low, wake each tree and make it glow.",
+        "When all three shine from tree to tree, the hedges part and set you free."
+      ],
+      "prompt": "Wake all three lantern trees.",
+      "complete_line": "Lantern Lane shines from tree to tree.",
+
+
+
+
+      "title": "THE TIN-STREAM BRIDGE",
+      "subtitle": "A broad Tin-Stream runs from north to south",
+      "intro": [
+        "The Tin-Stream chops the woods in two, the broken bridge needs help from YOU!",
+        "Two stars build the western way, two more bridge the eastern spray.",
+        "Rivet by rivet, beam by beam, make one bright road across the stream."
+      ],
+      "prompt": "Wake the four bridge rivets and build a path across the Tin-Stream.",
+      "complete_line": "Both halves of the bridge are secure. Cross the river to the eastern bank.",
+
+
+
+
+      "title": "PIP UNDER THE FERNS",
+      "subtitle": "A square spiral of mechanical leaves",
+      "intro": [
+        "Something blinks beneath the green; a tiny robot waits unseen.",
+        "Follow the grassy trail with care, Pip is waiting for you there.",
+        "Say hello, he'll beep, he's just the first friend you'll soon meet."
+      ],
+      "prompt": "Follow the curling trail to Pip.",
+      "complete_line": "Pip wakes with a polite little beep.",
+
+
+
+
+      "title": "PIP'S HOME LOOP",
+      "subtitle": "A broad loop around a warm round beacon",
+      "intro": [
+        "Pip trots onward, small and fleet, home is humming around his feet.",
+        "His bright beacon hums clear, little robots gather near.",
+        "Lead Pip home beside your light, the beacon wakes and keeps it bright."
+      ],
+      "prompt": "Lead Pip to the warm home beacon.",
+      "complete_line": "Pip performs a very small dance.",
+
+
+
+      "title": "THE WHISPER ORCHARD",
+      "subtitle": "Bell-fruit trees make a friendly musical maze",
+      "intro": [
+        "Three fruit trees sway among the leaves; each keeps a note in their leaves.",
+        "Moths must wake them, light must flow; copper, silver, tin will glow.",
+        "Their bright notes weave from tree to tree; the forest finds its melody."
+      ],
+      "prompt": "Visit the copper, silver, and tin bells.",
+      "complete_line": "All this singing broke the curse. The forest remembers its middle verse.",
+
+
+
+      "title": "THE STAR BATTERY",
+      "subtitle": "Five patient ground-stars in a circuit garden",
+      "intro": [
+        "Five small stars sleep under moss, hiding their sparks from the frost.",
+        "They charge the Dawn Key through the night, gather together and wake its light.",
+        "Star by star, the pathways gleam, light the garden like a dream."
+      ],
+      "prompt": "Collect all five ground-stars.",
+      "complete_line": "The Dawn Key sounds like a pocketful of tiny bells.",
+
+
+
+
+      "title": "THE GREAT DAWN TREE",
+      "subtitle": "The last chamber holds a sleeping mechanical sunrise",
+      "intro": [
+        "Beyond the flowers the Dawn Tree waits, one sleeping root guards the gates.",
+        "Bring the lanterns, bells and stars, moths and robots, from near and far.",
+        "Gather close and it will start, to wake the morning with its heart."
+      ],
+      "prompt": "Gather around the bright Dawn Heart.",
+      "complete_line": "Morning returns. Every little light helped.",
+
+
+
+
+
